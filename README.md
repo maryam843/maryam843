@@ -6,13 +6,13 @@ I work on data projects that start from a real question, compare every model wit
 
 ### Projects
 
-**Data analysis**
+**Data analysis and statistics**
 
 - [Olist Customer Satisfaction](https://github.com/maryam843/olist-customer-satisfaction): how late deliveries relate to review scores across 95,808 orders, with DuckDB SQL and a leakage-safe XGBoost model. Orders 4 to 7 days late averaged 2.11 stars, against 4.29 for orders that arrived early.
 - [UK Road Collision Analytics](https://github.com/maryam843/uk-road-accident-analytics): 2,287,427 official collisions in Great Britain, with crash hotspots compared by count and by risk per vehicle-km. The cleaned data shows a 0.000% difference from the official table RAS0101.
 - [IoT Indoor Air-Quality Forecasting](https://github.com/maryam843/iot-indoor-air-quality-forecasting): an Arduino sensor node, 1,854,356 raw readings rebuilt into a 21,016-row 1-minute dataset, and forecasts checked against naive baselines. For next-minute VOC, a Random Forest reaches R² 0.9709, below 0.9886 for repeating the last value.
 
-**Machine learning and AI**
+**Data science and machine learning**
 
 - [Waste Image Classification](https://github.com/maryam843/waste-image-classification): a PyTorch waste-photo classifier with a hash-pinned split, McNemar tests and Grad-CAM, plus a [live demo](https://huggingface.co/spaces/Maryamdafc/waste-image-classification). A frozen ResNet-18 reaches 0.843 test accuracy on 298 TrashNet test photos, against 0.510 for logistic regression on pixels.
 - [WiFi Indoor Localization](https://github.com/maryam843/wifi-indoor-localization-ujiindoorloc): building, floor and position from one WiFi scan, tested on scans recorded about four months later. The floor is right for 0.9190 of scans, against 0.8965 for a kNN baseline.
