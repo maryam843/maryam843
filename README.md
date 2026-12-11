@@ -23,7 +23,7 @@ I work on data projects that start from a real question, compare every model wit
 
 - [Python Concurrency Benchmarks](https://github.com/maryam843/python-concurrency-benchmarks): when threads, processes and MPI make Python faster, with every parallel answer checked against the sequential one. MPI with 4 ranks was 2.61x faster on a pipeline over 48,722,602 NYC taxi trips.
 - [Parallel MRI Image Pipeline](https://github.com/maryam843/parallel-mri-image-pipeline): a brain MRI filter and texture-feature pipeline parallelised with multiprocessing, plus a near-duplicate check for train/test leakage in a public dataset. The filter stage runs 2.34x faster on 4 processes, with output identical to the sequential run.
-- [Route Optimisation: Genetic Algorithm vs 2-opt and OR-Tools](https://github.com/maryam843/route-optimisation-genetic-algorithm): a genetic algorithm compared fairly with nearest neighbour, 2-opt and OR-Tools for van routes, plus an MPI island model. The islands return identical routes and run 3.45 times faster with 4 MPI processes.
+- [Route Optimisation: Genetic Algorithm vs Standard Route Solvers](https://github.com/maryam843/route-optimisation-genetic-algorithm): a genetic algorithm compared fairly with nearest neighbour, 2-opt and OR-Tools for van routes, plus an MPI island model. The islands return identical routes and run 3.45 times faster with 4 MPI processes.
 - [Maze Pathfinding, Sequential and Distributed](https://github.com/maryam843/maze-pathfinding-distributed): BFS, A* and wall followers, run sequentially and with multiprocessing, MPI and Celery on RabbitMQ. BFS and A* find the shortest route, 127 moves, against 1,279 for the right-hand wall follower.
 
 **Web and backend**
