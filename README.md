@@ -2,7 +2,7 @@
 
 B.Sc. Data Science and AI, University of Doha for Science and Technology (UDST), Qatar; graduated June 2026. Looking for data analyst and data/AI roles.
 
-I work on data projects that start from a real question, compare every model with simple baselines, and report the result even when the baseline wins. My repos include SQL and Python analysis of 95,808 e-commerce orders, 2,287,427 UK road collisions reconciled exactly with official totals, PySpark on 4,888,168 flights and a PyTorch image classifier with a public demo. Each of my own repos has automated tests, CI, a results section with baselines and an honest list of limitations. I have also co-authored two scoping review manuscripts and completed two internships in Qatar in 2026.
+I work on data projects that start from a real question, compare every model with simple baselines, and report the result even when the baseline wins. My repos include SQL and Python analysis of 95,808 e-commerce orders, 2,287,427 UK road collisions reconciled exactly with official totals, PySpark on 4,888,168 flights and a PyTorch image classifier with a public demo. I have also co-authored two scoping review manuscripts and completed two internships in Qatar in 2026.
 
 ### Projects
 
